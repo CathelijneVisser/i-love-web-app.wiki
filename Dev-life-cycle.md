@@ -9,6 +9,12 @@ Ik heb een breakdown schets gemaakt voor de ovezichts pagina's
 
 ## Bouwen
 
+Eerst heb ik een astro project aangemaakt met
+```js
+npm create astro@latest
+```
+
+Ik heb voor de blog opzet gekozen.
 
 ## Integren
 
