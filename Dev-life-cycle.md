@@ -3,7 +3,9 @@ Ik heb gekozen voor astro als framework omdat ik een blog wil maken en astro lij
 
 ## Ontwerpen
 
-![E47139A1-7EAF-4464-B795-488B8612A05A](https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/3823ce3c-7ce9-49de-9a45-e1bae280ae39)
+<img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/3823ce3c-7ce9-49de-9a45-e1bae280ae39" alt="">
+
+Ik heb een breakdown schets gemaakt voor de ovezichts pagina's
 
 ## Bouwen
 
