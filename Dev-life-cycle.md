@@ -33,3 +33,4 @@ npm run dev
 https://docs.astro.build/en/guides/deploy/
 https://docs.astro.build/en/guides/cms/contentful/
 https://docs.astro.build/en/install/auto/
+https://docs.astro.build/en/core-concepts/project-structure/
