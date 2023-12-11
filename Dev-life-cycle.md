@@ -28,3 +28,8 @@ npm run dev
 
 
 ## Testen
+
+## Bronnen
+https://docs.astro.build/en/guides/deploy/
+https://docs.astro.build/en/guides/cms/contentful/
+https://docs.astro.build/en/install/auto/
