@@ -16,7 +16,13 @@ Eerst heb ik een astro project aangemaakt met
 npm create astro@latest
 ```
 
-Ik heb voor de blog opzet gekozen.
+Ik heb voor de blog opzet gekozen. En ik moest mijn node versie updaten.
+
+Daarna kon ik de live server starten met
+
+```js
+npm run dev
+```
 
 ## Integren
 
