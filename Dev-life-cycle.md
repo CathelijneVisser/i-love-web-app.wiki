@@ -24,6 +24,10 @@ Daarna kon ik de live server starten met
 npm run dev
 ```
 
+Ik heb geprobeert contentfull maar ik kom er niet uit hoe ik het moet koppelen. Dus ik heb besloten om wegens tijd een ander CMS te gebruiken.
+Ik heb hierna meerdere CMSen geprobert maar het lukt nergens dus toen heb ik gekozen om het met hygraoh te doen omdat ik daar al ervaring mee heb.
+
+
 ## Integren
 
 
@@ -34,3 +38,4 @@ https://docs.astro.build/en/guides/deploy/
 https://docs.astro.build/en/guides/cms/contentful/
 https://docs.astro.build/en/install/auto/
 https://docs.astro.build/en/core-concepts/project-structure/
+https://docs.astro.build/en/guides/cms/strapi/
