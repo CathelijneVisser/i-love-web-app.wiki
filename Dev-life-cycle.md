@@ -9,6 +9,12 @@ Ik heb als CMS voor contentfull gekozen omdat er een goede [guide vanuit Astro i
 
 Ik heb een breakdown schets gemaakt voor de ovezichts pagina's
 
+<img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/3d8dad64-f084-4e6c-a727-7af40c718c48" alt="" />
+
+Ik heb van een color picker gebruik gemaakt om de kleuren voor de site te kiezen.
+
+
+
 ## Bouwen
 
 Eerst heb ik een astro project aangemaakt met
