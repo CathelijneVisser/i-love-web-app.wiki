@@ -7,7 +7,8 @@ Ik heb als CMS voor contentfull gekozen omdat er een goede [guide vanuit Astro i
 
 <img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/3823ce3c-7ce9-49de-9a45-e1bae280ae39" alt="">
 
-Ik heb een breakdown schets gemaakt voor de ovezichts pagina's
+Ik heb een breakdown schets gemaakt voor de detail pagina's.
+Ik heb achteraf tijdens het coderen besloten om het menu weg te halen en in plaats  daarvan ook een overzichts pagina te maken.
 
 <img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/3d8dad64-f084-4e6c-a727-7af40c718c48" alt="" />
 
