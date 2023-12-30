@@ -39,7 +39,15 @@ Ik heb hierna meerdere CMSen geprobert maar het lukt nergens dus toen heb ik gek
 
 Ik probeer mijn site live te zetten in vercel. 
 
+<img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/94b3c19c-34fa-49c4-ab5b-eee7fddfd9fb" alt="" />
+
 Eerst kreeg ik een error dat mijn site niet gebouwd kon worden omdat hij het build command niet herkende. Dit heb ik op gelost door in de instellingen de subdirectory intevullen omdat ik alles nog in een mapje heb staan binnen mijn project.
+
+
+
+<img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/4862b083-ae44-45e1-8968-ecce3945f0a7" alt="" />
+
+Daarna kreeg ik een error voor mijnn node modules.
 
 ## Testen
 
