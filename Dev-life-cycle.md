@@ -47,7 +47,7 @@ Eerst kreeg ik een error dat mijn site niet gebouwd kon worden omdat hij het bui
 
 <img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/0ecb5593-47d3-49c8-bf28-2402d634db72" alt="" />
 
-Daarna kreeg ik een error voor mijnn node modules. Maar bovven de error staat een andere error met mijn site description.
+Daarna kreeg ik een error voor mijnn node modules. Maar bovven de error staat een andere error met mijn site description. Daarmee heb ik eerder tijdens het bouwen al een error gehad maar ik heb die nog niet door gepushed.
 
 ## Testen
 
