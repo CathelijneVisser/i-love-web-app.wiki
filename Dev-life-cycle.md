@@ -37,6 +37,9 @@ Ik heb hierna meerdere CMSen geprobert maar het lukt nergens dus toen heb ik gek
 
 ## Integren
 
+Ik probeer mijn site live te zetten in vercel. 
+
+Eerst kreeg ik een error dat mijn site niet gebouwd kon worden omdat hij het build command niet herkende. Dit heb ik op gelost door in de instellingen de subdirectory intevullen omdat ik alles nog in een mapje heb staan binnen mijn project.
 
 ## Testen
 
