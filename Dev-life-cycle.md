@@ -34,6 +34,14 @@ npm run dev
 Ik heb geprobeert contentfull maar ik kom er niet uit hoe ik het moet koppelen. Dus ik heb besloten om wegens tijd een ander CMS te gebruiken.
 Ik heb hierna meerdere CMSen geprobert maar het lukt nergens dus toen heb ik gekozen om het met hygraoh te doen omdat ik daar al ervaring mee heb.
 
+Ik heb ervoor gekozen om voor nu te focussen op het bouwen en astro beter leren kennen en daarna nog een poging te doen om een cms te koppelen. 
+
+Ik heb de about me pagina verwijderd want die heb ik niet nodig.
+
+Ik heb de home pagina layout verandert en de code die er al was semanieser gemaakt. 
+
+Ik heb de blog post layouts aangepast zodat het mobile first staat en die heb ik responsive gemaakt.
+
 
 ## Integren
 
