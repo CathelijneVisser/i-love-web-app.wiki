@@ -61,6 +61,7 @@ Ik heb een adaptor voor astro voor vercel gevonden die ik geinstaleerd heb.
 ```js
 npx astro add vercel
 ```
+Daarmee zijn alle errors verholpen.
 
 ## Testen
 
