@@ -57,6 +57,11 @@ Eerst kreeg ik een error dat mijn site niet gebouwd kon worden omdat hij het bui
 
 Daarna kreeg ik een error voor mijnn node modules. Maar bovven de error staat een andere error met mijn site description. Daarmee heb ik eerder tijdens het bouwen al een error gehad maar ik heb die nog niet door gepushed.
 
+Ik heb een adaptor voor astro voor vercel gevonden die ik geinstaleerd heb.
+```js
+npx astro add vercel
+```
+
 ## Testen
 
 ## Bronnen
