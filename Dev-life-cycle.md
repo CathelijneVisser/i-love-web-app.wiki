@@ -75,6 +75,12 @@ const { Content } = await post.render();
 
 ## Testen
 
+<img src="https://github.com/CathelijneVisser/i-love-web-app/assets/112855711/64e37bc4-a726-476f-9ca5-820b63800ba2" alt="">
+
+Ik heb een lighthouse test gedaan op accessibility, performance en best practices. Daar kwamen de scores 100, 99 en 100 uit.
+
+Ik heb door mijn site heen getapt en ik kon overal waar ik op kan klikken ook met het toetsenbord komen en je komt nergens vast te zitten.
+
 ## Bronnen
 https://docs.astro.build/en/guides/deploy/
 https://docs.astro.build/en/guides/cms/contentful/
