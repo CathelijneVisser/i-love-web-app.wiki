@@ -61,7 +61,17 @@ Ik heb een adaptor voor astro voor vercel gevonden die ik geinstaleerd heb.
 ```js
 npx astro add vercel
 ```
-Daarmee zijn alle errors verholpen.
+Daarna had ik door de adaptor problemen met de post.render die heb ik verholpen door de render aan te passen,
+
+```js
+const posts = await getCollection('blog');
+type Props = CollectionEntry<'blog'>;
+
+const { slug } = Astro.params;
+const post = posts.find((page) => page.slug === slug);
+if (!post) return Astro.redirect("/404");
+const { Content } = await post.render();
+```
 
 ## Testen
 
