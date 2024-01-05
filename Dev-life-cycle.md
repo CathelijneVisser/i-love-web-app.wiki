@@ -87,3 +87,5 @@ https://docs.astro.build/en/guides/cms/contentful/
 https://docs.astro.build/en/install/auto/
 https://docs.astro.build/en/core-concepts/project-structure/
 https://docs.astro.build/en/guides/cms/strapi/
+https://docs.astro.build/en/core-concepts/routing/
+https://docs.astro.build/en/reference/api-reference/
