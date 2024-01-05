@@ -40,7 +40,7 @@ Ik heb de about me pagina verwijderd want die heb ik niet nodig.
 
 Ik heb de home pagina layout verandert en de code die er al was semanieser gemaakt. 
 
-Ik heb de blog post layouts aangepast zodat het mobile first staat en die heb ik responsive gemaakt.
+Ik heb de blog post layouts aangepast zodat het mobile first staat en die heb ik responsive proberen te maken maar daar liep ik vast want ik kan een slot niet stylen maar de slot haalt markdown data op dus dat kan ik ook niet helemaal stylen geloof ik.
 
 
 ## Integren
