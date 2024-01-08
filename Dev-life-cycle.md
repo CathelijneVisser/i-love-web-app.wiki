@@ -42,6 +42,8 @@ Ik heb de home pagina layout verandert en de code die er al was semanieser gemaa
 
 Ik heb de blog post layouts aangepast zodat het mobile first staat en die heb ik responsive proberen te maken maar daar liep ik vast want ik kan een slot niet stylen maar de slot haalt markdown data op dus dat kan ik ook niet helemaal stylen geloof ik.
 
+Ik heb besloten dat ik geen cms nodig heb omdat er al een markdown versie is met alleen de data in astro en omdat ik zelf de persoon ben die de blogs typt en ik mijn code begrijp en kan aanpassen.
+
 
 ## Integren
 
