@@ -1,5 +1,5 @@
 ## Analyseren
-Ik heb gekozen voor astro als framework omdat ik een blog wil maken en astro lijkt daar een goede opzet voor te hebben. Ook heb ik goede dingen gehoord over astro tijdens de presentaties aan het eind van sprint 15. 
+Ik heb gekozen voor astro als framework omdat ik een blog wil maken en astro lijkt daar een goede opzet voor te hebben. Ook heb ik goede dingen gehoord over astro tijdens de presentaties aan het eind van sprint 15. Astro is speciaal gemaakt voor websites die veel content gaan hebben zoals bijvoorbeeld blogs, portofolio's en marketing sites. Astro legt veel focus op ervoor zorgen dat deze websites snel en effiecent zijn. Hierdoor is er meteen een goede performance. Astro maakt gebruik van server side rendering waardoor het simpel blijft en de performance optimaal is. 
 
 Ik heb als CMS voor contentfull gekozen omdat er een goede [guide vanuit Astro is](https://docs.astro.build/en/guides/cms/contentful/).
 
